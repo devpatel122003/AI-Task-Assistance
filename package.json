@@ -1,7 +1,29 @@
 {
 	"name": "ai-task-assistant",
-	"version": "0.0.0",
+	"version": "1.0.0",
+	"description": "Chat-based task manager on Cloudflare Workers, using Llama 3.3 on Workers AI and per-user Durable Objects for state.",
 	"private": true,
+	"license": "MIT",
+	"author": "Dev Patel (https://github.com/devpatel122003)",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/devpatel122003/AI-Task-Assistance.git"
+	},
+	"homepage": "https://github.com/devpatel122003/AI-Task-Assistance#readme",
+	"bugs": {
+		"url": "https://github.com/devpatel122003/AI-Task-Assistance/issues"
+	},
+	"keywords": [
+		"cloudflare-workers",
+		"workers-ai",
+		"durable-objects",
+		"llama",
+		"llm",
+		"task-manager",
+		"todo",
+		"chatbot",
+		"serverless"
+	],
 	"scripts": {
 		"deploy": "wrangler deploy",
 		"dev": "wrangler dev",
